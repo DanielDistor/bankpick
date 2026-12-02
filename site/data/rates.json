@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "fed_funds": {
     "rate": 3.88,
-    "as_of": "2026-10-01"
+    "as_of": "2026-11-01"
   },
   "treasury_1y": {
-    "rate": 4.46,
-    "as_of": "2026-10-01"
+    "rate": 4.52,
+    "as_of": "2026-11-01"
   },
   "banks": [
     {
@@ -128,22 +128,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-02"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-02"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-02"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-02"
     }
   ],
   "trend": {
@@ -472,6 +472,10 @@
       {
         "date": "2026-10-01",
         "rate": 3.88
+      },
+      {
+        "date": "2026-11-01",
+        "rate": 3.88
       }
     ],
     "flags": [
@@ -529,24 +533,17 @@
       "url": null
     },
     {
+      "name": "Forbright Bank",
+      "term_months": 12,
+      "apy": 5.0,
+      "min_deposit": 1000,
+      "url": null
+    },
+    {
       "name": "BTG Pactual Bank",
       "term_months": 12,
       "apy": 4.65,
       "min_deposit": 500,
-      "url": null
-    },
-    {
-      "name": "CFG Bank",
-      "term_months": 12,
-      "apy": 4.65,
-      "min_deposit": 500,
-      "url": null
-    },
-    {
-      "name": "Sallie Mae Bank",
-      "term_months": 12,
-      "apy": 4.65,
-      "min_deposit": 2500,
       "url": null
     },
     {
@@ -576,6 +573,13 @@
       "apy": 4.76,
       "min_deposit": 500,
       "url": "https://www.bankrate.com/banking/reviews/happen-bank/"
+    },
+    {
+      "name": "Barclays",
+      "term_months": 24,
+      "apy": 4.75,
+      "min_deposit": 0,
+      "url": "https://www.bankrate.com/banking/reviews/barclays/"
     },
     {
       "name": "Marcus by Goldman Sachs",
@@ -657,29 +661,29 @@
   ],
   "treasuries": {
     "12": {
-      "rate": 4.46,
-      "as_of": "2026-10-01"
+      "rate": 4.52,
+      "as_of": "2026-11-01"
     },
     "24": {
-      "rate": 4.74,
-      "as_of": "2026-10-01"
+      "rate": 4.68,
+      "as_of": "2026-11-01"
     },
     "36": {
-      "rate": 4.84,
-      "as_of": "2026-10-01"
+      "rate": 4.72,
+      "as_of": "2026-11-01"
     },
     "60": {
-      "rate": 4.93,
-      "as_of": "2026-10-01"
+      "rate": 4.77,
+      "as_of": "2026-11-01"
     }
   },
   "health": {
-    "generated_at": "2026-12-01T00:53:26Z",
+    "generated_at": "2026-12-02T10:00:27Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-01"
+        "detail": "Bankrate rates as of 2026-12-02"
       },
       {
         "name": "Banks parsed",
@@ -699,12 +703,12 @@
       {
         "name": "Fed data is current",
         "ok": true,
-        "detail": "FRED, 2026-10-01"
+        "detail": "FRED, 2026-11-01"
       },
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-01"
+        "detail": "as of 2026-12-02"
       },
       {
         "name": "dbt tests",
@@ -715,6 +719,13 @@
     "history_weeks": 55
   },
   "brief": [
+    {
+      "date": "2026-12-02",
+      "headline": "Vio Bank is still #1 at 4.40%.",
+      "items": [
+        "1-year Treasury moved from 4.46% to 4.52%."
+      ]
+    },
     {
       "date": "2026-12-01",
       "headline": "Vio Bank is still #1 at 4.40%.",
@@ -752,11 +763,6 @@
       "items": [
         "Vio Bank added a promo: 4.40% for 3 months."
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
-      "items": []
     }
   ]
 }
