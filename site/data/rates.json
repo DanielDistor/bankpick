@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -27,7 +27,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.peak.bank/peak-bank/savings",
-      "badge": "Top 3 for 8 weeks"
+      "badge": "Top 3 for 9 weeks"
     },
     {
       "name": "EverBank",
@@ -37,7 +37,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.everbank.com/",
-      "badge": "Steady rate for 8 weeks"
+      "badge": "Steady rate for 9 weeks"
     },
     {
       "name": "Happen Bank",
@@ -47,7 +47,7 @@
       "min_balance_for_apy": 250,
       "min_monthly_deposit": 250,
       "url": "https://www.happen.com/",
-      "badge": "Top 3 for 26 weeks"
+      "badge": "Top 3 for 27 weeks"
     },
     {
       "name": "Western State Bank",
@@ -57,7 +57,17 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Top 3 for 17 weeks"
+      "badge": "Top 3 for 18 weeks"
+    },
+    {
+      "name": "Bread Savings",
+      "apy": 4.15,
+      "promo": null,
+      "min_opening": 100,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": "https://www.breadfinancial.com/en/bread-savings.html",
+      "badge": "Steady rate for 8 weeks"
     },
     {
       "name": "Accordia Bank",
@@ -67,17 +77,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": null
-    },
-    {
-      "name": "Bread Savings",
-      "apy": 4.05,
-      "promo": null,
-      "min_opening": 100,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": "https://www.breadfinancial.com/en/bread-savings.html",
-      "badge": null
+      "badge": "Steady rate for 8 weeks"
     },
     {
       "name": "Live Oak Bank",
@@ -87,7 +87,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.liveoak.bank/",
-      "badge": "Steady rate for 12 weeks"
+      "badge": "Steady rate for 13 weeks"
     },
     {
       "name": "TAB Bank",
@@ -97,7 +97,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.tabbank.com/",
-      "badge": "Steady rate for 10 weeks"
+      "badge": "Steady rate for 11 weeks"
     },
     {
       "name": "Bask Bank",
@@ -107,7 +107,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://baskbank.com/",
-      "badge": "Steady rate for 9 weeks"
+      "badge": "Steady rate for 10 weeks"
     },
     {
       "name": "CIT Bank",
@@ -121,29 +121,29 @@
       "min_balance_for_apy": 5000,
       "min_monthly_deposit": 0,
       "url": "https://www.cit.com/cit-bank/platinum-savings",
-      "badge": "Steady rate for 10 weeks"
+      "badge": "Steady rate for 11 weeks"
     }
   ],
   "big_banks": [
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     }
   ],
   "trend": {
@@ -422,6 +422,11 @@
         "week": "2026-11-23",
         "name": "Vio Bank",
         "apy": 4.4
+      },
+      {
+        "week": "2026-11-30",
+        "name": "Vio Bank",
+        "apy": 4.4
       }
     ],
     "fed_funds": [
@@ -540,7 +545,7 @@
       "url": null
     },
     {
-      "name": "BTG Pactual Bank",
+      "name": "Third Federal Savings and Loan Association of Cleveland",
       "term_months": 12,
       "apy": 4.65,
       "min_deposit": 500,
@@ -556,7 +561,7 @@
     {
       "name": "Bread Savings",
       "term_months": 18,
-      "apy": 4.85,
+      "apy": 4.9,
       "min_deposit": 1500,
       "url": "https://www.bankrate.com/banking/reviews/bread-savings/"
     },
@@ -575,16 +580,9 @@
       "url": "https://www.bankrate.com/banking/reviews/happen-bank/"
     },
     {
-      "name": "Barclays",
-      "term_months": 24,
-      "apy": 4.75,
-      "min_deposit": 0,
-      "url": "https://www.bankrate.com/banking/reviews/barclays/"
-    },
-    {
       "name": "Marcus by Goldman Sachs",
       "term_months": 24,
-      "apy": 4.6,
+      "apy": 4.7,
       "min_deposit": 500,
       "url": "https://www.bankrate.com/banking/reviews/marcus/"
     },
@@ -678,12 +676,12 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-02T10:00:27Z",
+    "generated_at": "2026-12-03T14:23:06Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-02"
+        "detail": "Bankrate rates as of 2026-12-03"
       },
       {
         "name": "Banks parsed",
@@ -708,7 +706,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-02"
+        "detail": "as of 2026-12-03"
       },
       {
         "name": "dbt tests",
@@ -716,9 +714,16 @@
         "detail": "51 of 51 passed"
       }
     ],
-    "history_weeks": 55
+    "history_weeks": 56
   },
   "brief": [
+    {
+      "date": "2026-12-03",
+      "headline": "Vio Bank is still #1 at 4.40%.",
+      "items": [
+        "Bread Savings raised its rate 0.10 pts to 4.15%."
+      ]
+    },
     {
       "date": "2026-12-02",
       "headline": "Vio Bank is still #1 at 4.40%.",
@@ -755,13 +760,6 @@
       "headline": "Vio Bank is still #1 at 4.40%.",
       "items": [
         "Vio Bank's promo rate ended."
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Vio Bank added a promo: 4.40% for 3 months."
       ]
     }
   ]
