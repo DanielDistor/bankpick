@@ -1,7 +1,7 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "data": {
         "banks": [
           {
@@ -75,7 +75,7 @@
       }
     },
     "prev": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "data": {
         "banks": [
           {
@@ -104,13 +104,13 @@
             "promo": null
           },
           {
-            "name": "Accordia Bank",
-            "apy": 4.1,
+            "name": "Bread Savings",
+            "apy": 4.15,
             "promo": null
           },
           {
-            "name": "Bread Savings",
-            "apy": 4.05,
+            "name": "Accordia Bank",
+            "apy": 4.1,
             "promo": null
           },
           {
@@ -150,6 +150,11 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-04",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-03",
       "headline": "Vio Bank is still #1 at 4.40%.",

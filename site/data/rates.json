@@ -128,22 +128,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     }
   ],
   "trend": {
@@ -676,7 +676,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-03T14:23:06Z",
+    "generated_at": "2026-12-04T20:15:02Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -706,7 +706,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-03"
+        "detail": "as of 2026-12-04"
       },
       {
         "name": "dbt tests",
@@ -717,6 +717,11 @@
     "history_weeks": 56
   },
   "brief": [
+    {
+      "date": "2026-12-04",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-03",
       "headline": "Vio Bank is still #1 at 4.40%.",
@@ -754,13 +759,6 @@
       "date": "2026-11-27",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Vio Bank's promo rate ended."
-      ]
     }
   ]
 }
