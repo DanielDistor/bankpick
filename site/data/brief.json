@@ -1,7 +1,7 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "data": {
         "banks": [
           {
@@ -79,13 +79,17 @@
       }
     },
     "prev": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "data": {
         "banks": [
           {
             "name": "Vio Bank",
             "apy": 4.4,
-            "promo": null
+            "promo": {
+              "apy": 4.4,
+              "months": 3,
+              "expires": null
+            }
           },
           {
             "name": "Peak Bank",
@@ -154,6 +158,11 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-06",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-05",
       "headline": "Vio Bank is still #1 at 4.40%.",

@@ -132,22 +132,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     }
   ],
   "trend": {
@@ -584,13 +584,6 @@
       "url": "https://www.bankrate.com/banking/reviews/happen-bank/"
     },
     {
-      "name": "Barclays",
-      "term_months": 24,
-      "apy": 4.75,
-      "min_deposit": 0,
-      "url": "https://www.bankrate.com/banking/reviews/barclays/"
-    },
-    {
       "name": "Marcus by Goldman Sachs",
       "term_months": 24,
       "apy": 4.7,
@@ -687,7 +680,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-05T19:48:44Z",
+    "generated_at": "2026-12-06T19:47:31Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -717,7 +710,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-05"
+        "detail": "as of 2026-12-06"
       },
       {
         "name": "dbt tests",
@@ -728,6 +721,11 @@
     "history_weeks": 56
   },
   "brief": [
+    {
+      "date": "2026-12-06",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-05",
       "headline": "Vio Bank is still #1 at 4.40%.",
@@ -765,13 +763,6 @@
       "date": "2026-11-29",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Vio Bank added a promo: 4.40% for 3 months."
-      ]
     }
   ]
 }
