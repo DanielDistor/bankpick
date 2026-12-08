@@ -24,6 +24,16 @@
       "badge": null
     },
     {
+      "name": "Zynlo Bank",
+      "apy": 4.3,
+      "promo": null,
+      "min_opening": 0,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": null,
+      "badge": "Steady rate for 8 weeks"
+    },
+    {
       "name": "Peak Bank",
       "apy": 4.27,
       "promo": null,
@@ -78,16 +88,6 @@
       "apy": 4.1,
       "promo": null,
       "min_opening": 100,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": null,
-      "badge": "Steady rate for 8 weeks"
-    },
-    {
-      "name": "Zynlo Bank",
-      "apy": 4.1,
-      "promo": null,
-      "min_opening": 0,
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
@@ -510,6 +510,13 @@
   },
   "cds": [
     {
+      "name": "BTG Pactual Bank",
+      "term_months": 3,
+      "apy": 4.3,
+      "min_deposit": 500,
+      "url": null
+    },
+    {
       "name": "Bank5 Connect",
       "term_months": 3,
       "apy": 4.3,
@@ -524,10 +531,10 @@
       "url": null
     },
     {
-      "name": "Bask Bank",
-      "term_months": 3,
-      "apy": 4.2,
-      "min_deposit": 1000,
+      "name": "Live Oak Bank",
+      "term_months": 6,
+      "apy": 4.55,
+      "min_deposit": 2500,
       "url": null
     },
     {
@@ -545,13 +552,6 @@
       "url": null
     },
     {
-      "name": "Quorum Federal Credit Union",
-      "term_months": 6,
-      "apy": 4.4,
-      "min_deposit": 100,
-      "url": null
-    },
-    {
       "name": "Forbright Bank",
       "term_months": 12,
       "apy": 5.0,
@@ -559,16 +559,16 @@
       "url": null
     },
     {
-      "name": "Rising Bank",
+      "name": "BTG Pactual Bank",
       "term_months": 12,
-      "apy": 4.75,
-      "min_deposit": 1000,
+      "apy": 4.8,
+      "min_deposit": 500,
       "url": null
     },
     {
       "name": "Quorum Federal Credit Union",
       "term_months": 12,
-      "apy": 4.5,
+      "apy": 4.65,
       "min_deposit": 100,
       "url": "https://www.bankrate.com/banking/reviews/quorum-federal-credit-union/"
     },
@@ -592,6 +592,13 @@
       "apy": 4.76,
       "min_deposit": 500,
       "url": "https://www.bankrate.com/banking/reviews/happen-bank/"
+    },
+    {
+      "name": "Barclays",
+      "term_months": 24,
+      "apy": 4.75,
+      "min_deposit": 0,
+      "url": "https://www.bankrate.com/banking/reviews/barclays/"
     },
     {
       "name": "Marcus by Goldman Sachs",
@@ -683,7 +690,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-08T01:09:05Z",
+    "generated_at": "2026-12-08T22:58:56Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -728,7 +735,7 @@
       "date": "2026-12-08",
       "headline": "Vio Bank is still #1 at 4.40%.",
       "items": [
-        "Zynlo Bank joined the list at 4.10%.",
+        "Zynlo Bank joined the list at 4.30%.",
         "Sallie Mae Bank joined the list at 4.00%.",
         "Bask Bank dropped off the list."
       ]

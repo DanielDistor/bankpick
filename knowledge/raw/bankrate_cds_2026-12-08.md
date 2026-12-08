@@ -618,7 +618,7 @@ Their reviews hold us accountable for publishing high-quality and trustworthy co
 
 [ Verified Badge IconExpert verified ](/financial-review-board/)
 
-December 07, 2026
+December 08, 2026
 
 Opening a certificate of deposit (CD) allows you to lock in an attractive fixed rate and earn higher returns compared to traditional savings accounts, while providing guaranteed growth for a set period. Currently, the best CD rates still earn around 5% APY and are highest on short-term CDs. The top rate tracked by Bankrate's editorial team is 5.00% offered by Quorum Federal Credit Union. Read more 
 
@@ -627,15 +627,15 @@ Opening a certificate of deposit (CD) allows you to lock in an attractive fixed 
   - Quorum Federal Credit Union — 1.75% – 5.00% APY, $100 minimum deposit — 3 months - 5 years
   - Sallie Mae — 3.20% – 5.00% APY, $2,500 minimum deposit — 6 months - 5 years
   - Popular Direct — 4.30% – 5.00% APY, $10,000 minimum deposit — 3 months - 5 years
+  - BTG Pactual Bank — 4.30% – 4.90% APY, $500 minimum deposit — 3 months - 5 years
   - Bread Savings — 3.95% – 4.90% APY, $1,500 minimum deposit — 3 months - 5 years
-  - BTG Pactual Bank — 4.10% – 4.85% APY, $500 minimum deposit — 3 months - 5 years
   - E*TRADE — 4.25% – 4.80% APY, No minimum deposit — 6 months - 5 years
   - Synchrony Bank — 0.25% – 4.80% APY, No minimum deposit — 3 months - 5 years
   - Happen Bank — 3.40% – 4.76% APY, $500 minimum deposit — 6 months - 5 years
   - Barclays — 4.00% – 4.75% APY, No minimum deposit — 6 months - 5 years
+  - First National Bank of America — 3.85% – 4.75% APY, $1,000 minimum deposit — 3 months - 10 years
   - Marcus by Goldman Sachs — 3.75% – 4.70% APY, $500 minimum deposit — 6 months - 6 years
   - Third Federal Savings and Loan Association of Cleveland — 3.00% – 4.65% APY, $500 minimum deposit — 1 year - 5 years
-  - First National Bank of America — 3.85% – 4.65% APY, $1,000 minimum deposit — 3 months - 6 years
 
 
 
@@ -685,7 +685,7 @@ Definitions of terms
 
 Financial institution
 
-APY as of 12/7/2026
+APY as of 12/8/2026
 
 Min. depositMinimum deposit
 
@@ -699,7 +699,7 @@ Marcus by Goldman Sachs CD
 
 Bankrate score: 4.8 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.70%
 
 Min. depositMinimum deposit
@@ -725,7 +725,7 @@ E*TRADE Certificate of Deposit
 
 \--/5Bankrate score: not availableMember FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.75%
 
 Min. depositMinimum deposit
@@ -749,31 +749,7 @@ Barclays CD
 
 Bankrate score: 4.5 out of 5Member FDIC
 
-APY as of 12/7/2026
-    4.75%
-
-Min. depositMinimum deposit
-    $0
-
-Term
-    2 year
-
-Bankrate score
-    
-
-4.5/5Bankrate score: 4.5 out of 5
-
-Next
-
-Show more details
-
-Barclays CD
-
-4.5
-
-Bankrate score: 4.5 out of 5Member FDIC
-
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.50%
 
 Min. depositMinimum deposit
@@ -797,7 +773,7 @@ Marcus by Goldman Sachs CD
 
 Bankrate score: 4.8 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.60%
 
 Min. depositMinimum deposit
@@ -825,7 +801,7 @@ Synchrony Bank CD
 
 Bankrate score: 4.8 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.60%
 
 Min. depositMinimum deposit
@@ -847,25 +823,53 @@ Show more details
 
 Open a CD Account with Great Rates and No Minimum Deposit.
 
-Bread Savings 9-Month CD
+Capital One CD
 
-4.1
+4.6
 
-Bankrate score: 4.1 out of 5Member FDIC
+Bankrate score: 4.6 out of 5Member FDIC
 
-APY as of 12/7/2026
-    4.40%
+APY as of 12/8/2026
+    4.45%
 
 Min. depositMinimum deposit
-    $1,500
+    $0
 
 Term
-    9 month
+    1 year
 
 Bankrate score
     
 
-4.1/5Bankrate score: 4.1 out of 5
+4.6/5Bankrate score: 4.6 out of 5
+
+Start saving today with no minimum balance required
+
+Next
+
+Show more details
+
+Start saving today with no minimum balance required
+
+Happen Bank CD
+
+4.6
+
+Bankrate score: 4.6 out of 5Member FDIC
+
+APY as of 12/8/2026
+    4.75%
+
+Min. depositMinimum deposit
+    $500
+
+Term
+    11 month
+
+Bankrate score
+    
+
+4.6/5Bankrate score: 4.6 out of 5
 
 Next
 
@@ -877,7 +881,7 @@ Bread Savings 6-Month CD
 
 Bankrate score: 4.1 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.05%
 
 Min. depositMinimum deposit
@@ -901,7 +905,7 @@ Third Federal 12-Month Online CD
 
 Bankrate score: 3.5 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.65%
 
 Min. depositMinimum deposit
@@ -927,7 +931,7 @@ NexBank CD
 
 \--/5Bankrate score: not availableMember FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.55%
 
 Min. depositMinimum deposit
@@ -947,7 +951,7 @@ Show more details
 
 Show more results
 
-Showing 10 of 12
+Showing 10 of 11
 
 ## Don't settle for big-bank rates. Find a higher APY.
 
@@ -957,7 +961,7 @@ Earn more on your savings with one of Bankrate's top rates today.
 
 Member FDIC
 
-APY as of 12/7
+APY as of 12/8
 
 0.01%
 
@@ -977,7 +981,7 @@ Chase Bank CD[Read review](https://www.bankrate.com/banking/reviews/chase-bank/?
 
 Member FDIC
 
-APY as of 12/7
+APY as of 12/8
 
 0.03%
 
@@ -1023,7 +1027,7 @@ Bankrate score: 3.6 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/popular-direct/?wealthPostReviewModal=CD)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.85%
 
 Min. opening balanceMinimum opening balance
@@ -1056,7 +1060,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit
     $10,000
@@ -1141,7 +1145,7 @@ Bankrate score: 4.6 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/happen-bank/?wealthPostReviewModal=CD)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.76%
 
 Min. opening balanceMinimum opening balance
@@ -1173,7 +1177,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit
     $500
@@ -1257,7 +1261,7 @@ Bankrate score: 4.3 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/first-national-bank-of-america/?wealthPostReviewModal=CD)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.50%
 
 Min. opening balanceMinimum opening balance
@@ -1289,7 +1293,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit
     $1,000
@@ -1352,7 +1356,7 @@ Bankrate score: 4.2 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/sallie-mae-bank/?wealthPostReviewModal=CD)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.85%
 
 Min. opening balanceMinimum opening balance
@@ -1384,7 +1388,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit
     $2,500
@@ -1469,7 +1473,7 @@ Bankrate score: 4.1 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/btg-pactual/?wealthPostReviewModal=CD)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.85%
 
 Min. opening balanceMinimum opening balance
@@ -1501,7 +1505,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit
     $500
@@ -1586,7 +1590,7 @@ Bankrate score: 4.8 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/synchrony-bank/?wealthPostReviewModal=CD)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.80%
 
 Min. opening balanceMinimum opening balance
@@ -1618,7 +1622,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit
     $0
@@ -1701,7 +1705,7 @@ Bankrate score: 4.5 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/morgan-stanley-private/?wealthPostReviewModal=CD)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.70%
 
 Min. opening balanceMinimum opening balance
@@ -1735,7 +1739,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit
     $0
@@ -1820,8 +1824,8 @@ Bankrate score: 4.4 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/quorum-federal-credit-union/?wealthPostReviewModal=CD)
 
-APY as of 12/1/2026
-    4.50%
+APY as of 12/8/2026
+    4.65%
 
 Min. opening balanceMinimum opening balance
     $100
@@ -1851,7 +1855,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit
     $100
@@ -1936,7 +1940,7 @@ Bankrate score: 4.1 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/bread-savings/?wealthPostReviewModal=CD)
 
-APY as of 12/2/2026
+APY as of 12/8/2026
     4.90%
 
 Min. opening balanceMinimum opening balance
@@ -1968,7 +1972,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/2/2026
+    12/8/2026
 
 Minimum deposit
     $1,500
@@ -2054,7 +2058,7 @@ Bankrate score: 4.8 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/marcus/?wealthPostReviewModal=CD)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.70%
 
 Min. opening balanceMinimum opening balance
@@ -2087,7 +2091,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit
     $500
@@ -2161,6 +2165,123 @@ Date| Marcus by Goldman Sachs APY| National average APY
 12/23/2025| 3.95%| N/A  
 12/15/2025| 3.95%| N/A  
 12/09/2025| 3.95%| N/A  
+  
+### Barclays CD
+
+[](https://www.bankrate.com/banking/reviews/barclays/?wealthPostReviewModal=CD)
+
+Member FDIC4.5
+
+Bankrate score: 4.5 out of 5
+
+[Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/barclays/?wealthPostReviewModal=CD)
+
+APY as of 12/8/2026
+    4.75%
+
+Min. opening balanceMinimum opening balance
+    $0
+
+Term
+    2 year
+
+#### Why Barclays:
+
+Barclays offers solid to competitive yields on its CDs and doesn’t require a minimum opening deposit. It also allows a long grace period for deciding what to do with your funds once a CD matures — a full 14 days.
+
+Show details
+
+Pros & consAccount detailsRate history
+
+#### Pros
+
+  - No minimum deposit for any of the CDs.
+  - Competitive yields across CDs.
+  - Long grace period of 14 days.
+
+
+
+#### Cons
+
+  - No specialty CDs available.
+
+
+
+Offer valid as of
+    12/8/2026
+
+Minimum deposit
+    $0
+
+Early withdrawal penalty for 2 year CD
+    90 days
+
+#### Rate history for Barclays CD accounts
+
+See how rates for this account have changed over time. Interact with the trend lines to view APY by date.
+
+How do we get this data?
+
+Barclays APY
+
+National average APY
+
+See table view
+
+Date| Barclays APY| National average APY  
+---|---|---  
+12/01/2026| 4.75%| 1.92%  
+11/24/2026| 4.75%| 1.90%  
+11/17/2026| 4.75%| 1.90%  
+11/10/2026| 4.75%| 1.90%  
+11/03/2026| 4.75%| 1.90%  
+10/27/2026| 4.75%| 1.91%  
+10/20/2026| 4.75%| 1.91%  
+10/13/2026| 4.75%| 1.91%  
+10/06/2026| 4.35%| 1.91%  
+09/29/2026| 4.35%| 1.82%  
+09/22/2026| 4.35%| 1.82%  
+09/15/2026| 4.35%| 1.82%  
+09/08/2026| 3.00%| 1.82%  
+09/01/2026| 3.00%| 1.82%  
+08/25/2026| 3.00%| 1.81%  
+08/18/2026| 3.00%| 1.81%  
+08/11/2026| 3.00%| 1.81%  
+08/04/2026| 3.00%| 1.81%  
+07/28/2026| 3.00%| 1.79%  
+07/21/2026| 3.00%| 1.79%  
+07/14/2026| 3.00%| 1.79%  
+07/07/2026| 3.00%| 1.79%  
+06/30/2026| 3.00%| 1.77%  
+06/23/2026| 3.00%| 1.77%  
+06/16/2026| 3.00%| 1.77%  
+06/09/2026| 3.00%| 1.77%  
+06/02/2026| 3.00%| 1.77%  
+05/26/2026| 3.00%| 1.76%  
+05/19/2026| 3.00%| 1.76%  
+05/12/2026| 3.00%| 1.76%  
+05/05/2026| 3.00%| 1.76%  
+04/28/2026| 3.00%| 1.74%  
+04/21/2026| 3.00%| 1.74%  
+04/14/2026| 3.00%| 1.74%  
+04/07/2026| 3.00%| 1.74%  
+03/31/2026| 3.00%| 1.73%  
+03/24/2026| 3.00%| 1.73%  
+03/17/2026| 3.00%| 1.73%  
+03/10/2026| 3.00%| 1.73%  
+03/03/2026| 3.00%| 1.73%  
+02/24/2026| 3.00%| 1.72%  
+02/17/2026| 2.50%| 1.72%  
+02/10/2026| 2.50%| 1.72%  
+02/03/2026| 2.50%| 1.72%  
+01/27/2026| 2.50%| 1.70%  
+01/20/2026| 2.50%| 1.70%  
+01/13/2026| 2.50%| 1.70%  
+01/06/2026| 2.50%| 1.70%  
+12/30/2025| 2.50%| N/A  
+12/23/2025| 2.50%| N/A  
+12/16/2025| 2.50%| N/A  
+12/09/2025| 3.00%| N/A  
   
 ##  How Bankrate works
 
@@ -2252,21 +2373,21 @@ Here's where you'll find some of the top-yielding CDs by term.
 
 Institution | APY | Min. deposit  
 ---|---|---  
+BTG Pactual Bank |  4.30% APY |  $500  
 Bank5 Connect |  4.30% APY |  $500  
 Popular Direct |  4.30% APY |  $10,000  
-Bask Bank |  4.20% APY |  $1,000  
   
 Institution | APY | Min. deposit  
 ---|---|---  
+Live Oak Bank |  4.55% APY |  $2,500  
 Happen Bank |  4.50% APY |  $500  
 Popular Direct |  4.45% APY |  $10,000  
-Quorum Federal Credit Union |  4.40% APY |  $100  
   
 Institution | APY | Min. deposit  
 ---|---|---  
 Forbright Bank |  5.00% APY |  $1,000  
+BTG Pactual Bank |  4.80% APY |  $500  
 E*TRADE |  4.75% APY |  No minimum   
-Rising Bank |  4.75% APY |  $1,000  
   
 Institution | APY | Min. deposit  
 ---|---|---  
@@ -2280,11 +2401,11 @@ Quorum Federal Credit Union |  5.00% APY |  $100
 Sallie Mae |  5.00% APY |  $2,500  
 Popular Direct |  5.00% APY |  $10,000  
   
-_Note: Annual percentage yields (APYs) shown were updated between Nov. 30 and Dec. 6. Bankrate's editorial team validates this information regularly. APYs may have changed since they were last updated and may vary by region for some products. Bankrate includes only FDIC banks or NCUA credit unions in its listings._
+_Note: Annual percentage yields (APYs) shown were updated between Dec. 1 and Dec. 7. Bankrate's editorial team validates this information regularly. APYs may have changed since they were last updated and may vary by region for some products. Bankrate includes only FDIC banks or NCUA credit unions in its listings._
 
 ### Your CD can beat the average interest rates for CDs
 
-Researching [average interest rates](https://www.bankrate.com/banking/cds/current-cd-interest-rates/) provides insight into the [CD rate environment](https://www.bankrate.com/banking/cds/cd-rate-forecast/) and can help in finding a CD with a yield that's much higher than average. Here are the current average rates as of Dec 7, according to Bankrate's most recent survey of institutions:
+Researching [average interest rates](https://www.bankrate.com/banking/cds/current-cd-interest-rates/) provides insight into the [CD rate environment](https://www.bankrate.com/banking/cds/cd-rate-forecast/) and can help in finding a CD with a yield that's much higher than average. Here are the current average rates as of Dec 8, according to Bankrate's most recent survey of institutions:
 
 CD term |  CD national average APY  
 ---|---  

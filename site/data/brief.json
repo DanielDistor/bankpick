@@ -14,6 +14,11 @@
             }
           },
           {
+            "name": "Zynlo Bank",
+            "apy": 4.3,
+            "promo": null
+          },
+          {
             "name": "Peak Bank",
             "apy": 4.27,
             "promo": null
@@ -40,11 +45,6 @@
           },
           {
             "name": "Accordia Bank",
-            "apy": 4.1,
-            "promo": null
-          },
-          {
-            "name": "Zynlo Bank",
             "apy": 4.1,
             "promo": null
           },
@@ -167,7 +167,7 @@
       "date": "2026-12-08",
       "headline": "Vio Bank is still #1 at 4.40%.",
       "items": [
-        "Zynlo Bank joined the list at 4.10%.",
+        "Zynlo Bank joined the list at 4.30%.",
         "Sallie Mae Bank joined the list at 4.00%.",
         "Bask Bank dropped off the list."
       ]

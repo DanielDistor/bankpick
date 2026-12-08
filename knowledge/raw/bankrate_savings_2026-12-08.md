@@ -574,7 +574,7 @@ Their reviews hold us accountable for publishing high-quality and trustworthy co
 
 [ Verified Badge IconExpert verified ](/financial-review-board/)
 
-December 07, 2026
+December 08, 2026
 
 A high-yield savings account can be a safe place to earn interest on your money while keeping it easily accessible for emergencies and planning for economic downturns. Today's top savings rate is 4.40% APY offered by Vio Bank, which is around six times the current national average of 0.57% APY.   
   
@@ -584,12 +584,12 @@ In addition to a high APY, the best high-yield savings accounts don’t charge f
 
   - Vio Bank — 4.40% APY, $100 minimum deposit
   - CIT Bank — 4.35% APY, $100 minimum deposit
+  - Zynlo Bank — 4.30% APY, No minimum deposit
   - Peak Bank — 4.27% APY, $100 minimum deposit
   - Happen Bank — 4.20% APY, No minimum deposit
   - EverBank — 4.20% APY, No minimum deposit
   - Western State Bank — 4.20% APY, $1,000 minimum deposit
   - Bread Savings — 4.15% APY, $100 minimum deposit
-  - Zynlo Bank — 4.10% APY, No minimum deposit
   - Accordia Bank — 4.10% APY, $100 minimum deposit
   - Sallie Mae — 4.00% APY, No minimum deposit
   - Live Oak Bank — 4.00% APY, No minimum deposit
@@ -645,7 +645,7 @@ Definitions of terms
 
 Financial institution
 
-APY as of 12/7/2026
+APY as of 12/8/2026
 
 Min. balance for APYMinimum balance for APY
 
@@ -659,7 +659,7 @@ CIT Bank Platinum Savings account
 
 Bankrate score: 4.6 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.35%
 
 Min. balance for APYMinimum balance for APY
@@ -687,7 +687,7 @@ Capital One 360 Performance Savings™
 
 Bankrate score: 4.5 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     3.20%
 
 Min. balance for APYMinimum balance for APY
@@ -715,7 +715,7 @@ Marcus by Goldman Sachs savings
 
 Bankrate score: 4.3 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     3.50%
 
 Min. balance for APYMinimum balance for APY
@@ -737,13 +737,41 @@ Show more details
 
 Open an account & refer a friend for extra 1.00% APY. Terms apply.
 
+Openbank savings
+
+4.5
+
+Bankrate score: 4.5 out of 5Member FDIC
+
+APY as of 12/8/2026
+    4.35%
+
+Min. balance for APYMinimum balance for APY
+    $0.01
+
+Est. earningsEstimated earnings
+    $2,175
+
+Bankrate score
+    
+
+4.5/5Bankrate score: 4.5 out of 5
+
+Limited time offerOffer expires 12/14/2026Don't miss your last chance to boost your savings, offer ends 12/14/26
+
+Next
+
+Show more details
+
+Limited time offerOffer expires 12/14/2026Don't miss your last chance to boost your savings, offer ends 12/14/26
+
 Cash App savings
 
 4.2
 
 Bankrate score: 4.2 out of 5FDIC insurance eligible via Program Banks*
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     3.50%
 
 Min. balance for APYMinimum balance for APY
@@ -771,7 +799,7 @@ Vio Bank savings
 
 Bankrate score: 4.8 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.40%
 
 Min. balance for APYMinimum balance for APY
@@ -797,7 +825,7 @@ Mercury Personal High Yield Savings Account
 
 \--/5Bankrate score: not availableFDIC Insurance Eligible via Program Banks. See Offer Details.
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     3.50%
 
 Min. balance for APYMinimum balance for APY
@@ -821,7 +849,7 @@ U.S. Bank Smartly® Savings
 
 Bankrate score: 3.0 out of 5Member FDIC
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     3.50%
 
 Min. balance for APYMinimum balance for APY
@@ -839,35 +867,31 @@ Next
 
 Show more details
 
-Sallie Mae High Yield Savings Account
+LevelUp Savings
 
-5.0
+4.8
 
-Bankrate score: 5.0 out of 5Member FDIC
+Bankrate score: 4.8 out of 5Member FDIC
 
-APY as of 12/7/2026
-    4.00%
+APY as of 12/8/2026
+    4.20%
 
 Min. balance for APYMinimum balance for APY
     $0
 
 Est. earningsEstimated earnings
-    $2,000
+    $2,100
 
 Bankrate score
     
 
-5.0/5Bankrate score: 5.0 out of 5
-
-No monthly fees & no minimum deposits – open an account today!
+4.8/5Bankrate score: 4.8 out of 5
 
 Next
 
 Show more details
 
-No monthly fees & no minimum deposits – open an account today!
-
-Showing 8 of 8
+Showing 9 of 9
 
 ## Don't settle for big-bank rates. Find a higher APY.
 
@@ -877,7 +901,7 @@ Earn more on your savings with one of Bankrate's top rates today.
 
 Member FDIC
 
-APY as of 12/7
+APY as of 12/8
 
 0.01%
 
@@ -897,7 +921,7 @@ Chase Bank savings[Read review](https://www.bankrate.com/banking/reviews/chase-b
 
 Member FDIC
 
-APY as of 12/7
+APY as of 12/8
 
 0.04%
 
@@ -947,7 +971,7 @@ Bankrate score: 4.8 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/vio-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.40%
 
 Min. balance for APYMinimum balance for APY
@@ -983,7 +1007,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $100
@@ -1074,7 +1098,7 @@ Bankrate score: 4.6 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/cit-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     3.75%
 
 Min. balance for APYMinimum balance for APY
@@ -1109,7 +1133,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $100
@@ -1159,7 +1183,7 @@ Bankrate score: 4.7 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/peak-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.27%
 
 Min. balance for APYMinimum balance for APY
@@ -1196,7 +1220,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $100
@@ -1400,7 +1424,7 @@ Bankrate score: 4.8 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/happen-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.20%
 
 Min. balance for APYMinimum balance for APY
@@ -1435,7 +1459,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit to open
     $0
@@ -1501,7 +1525,7 @@ Bankrate score: 4.3 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/western-state-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.20%
 
 Min. balance for APYMinimum balance for APY
@@ -1537,7 +1561,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $1,000
@@ -1614,8 +1638,8 @@ Bankrate score: 5.0 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/zynlo-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/7/2026
-    4.10%
+APY as of 12/8/2026
+    4.30%
 
 Min. balance for APYMinimum balance for APY
     $0
@@ -1624,7 +1648,7 @@ Min. opening balanceMinimum opening balance
     $0
 
 Est. earningsEstimated earnings
-    $2,050
+    $2,150
 
 #### Why Zynlo Bank:
 
@@ -1649,7 +1673,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit to open
     $0
@@ -1735,7 +1759,7 @@ Bankrate score: 4.6 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/accordia-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.10%
 
 Min. balance for APYMinimum balance for APY
@@ -1770,7 +1794,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $100
@@ -1861,7 +1885,7 @@ Bankrate score: 4.7 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/bread-savings/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/2/2026
+APY as of 12/8/2026
     4.15%
 
 Min. balance for APYMinimum balance for APY
@@ -1897,7 +1921,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/2/2026
+    12/8/2026
 
 Minimum deposit to open
     $100
@@ -1984,7 +2008,7 @@ Bankrate score: 5.0 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/sallie-mae-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/7/2026
+APY as of 12/8/2026
     4.00%
 
 Min. balance for APYMinimum balance for APY
@@ -2018,7 +2042,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/7/2026
+    12/8/2026
 
 Minimum deposit to open
     $0
@@ -2109,7 +2133,7 @@ Bankrate score: 4.8 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/live-oak-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     4.00%
 
 Min. balance for APYMinimum balance for APY
@@ -2145,7 +2169,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $0
@@ -2236,7 +2260,7 @@ Bankrate score: 4.9 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/transportation-alliance-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/1/2026
+APY as of 12/8/2026
     3.95%
 
 Min. balance for APYMinimum balance for APY
@@ -2270,7 +2294,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/1/2026
+    12/8/2026
 
 Minimum deposit to open
     $0
