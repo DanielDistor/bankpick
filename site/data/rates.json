@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-08",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -84,6 +84,16 @@
       "badge": "Steady rate for 8 weeks"
     },
     {
+      "name": "Zynlo Bank",
+      "apy": 4.1,
+      "promo": null,
+      "min_opening": 0,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": null,
+      "badge": "Steady rate for 8 weeks"
+    },
+    {
       "name": "Live Oak Bank",
       "apy": 4.0,
       "promo": null,
@@ -94,6 +104,16 @@
       "badge": "Steady rate for 13 weeks"
     },
     {
+      "name": "Sallie Mae Bank",
+      "apy": 4.0,
+      "promo": null,
+      "min_opening": 0,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": null,
+      "badge": null
+    },
+    {
       "name": "TAB Bank",
       "apy": 3.95,
       "promo": null,
@@ -102,16 +122,6 @@
       "min_monthly_deposit": 0,
       "url": "https://www.tabbank.com/",
       "badge": "Steady rate for 11 weeks"
-    },
-    {
-      "name": "Bask Bank",
-      "apy": 3.9,
-      "promo": null,
-      "min_opening": 0,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": "https://baskbank.com/",
-      "badge": "Steady rate for 10 weeks"
     },
     {
       "name": "CIT Bank",
@@ -132,22 +142,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-08"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-08"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-08"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-08"
     }
   ],
   "trend": {
@@ -549,10 +559,10 @@
       "url": null
     },
     {
-      "name": "Third Federal Savings and Loan Association of Cleveland",
+      "name": "Rising Bank",
       "term_months": 12,
-      "apy": 4.65,
-      "min_deposit": 500,
+      "apy": 4.75,
+      "min_deposit": 1000,
       "url": null
     },
     {
@@ -605,16 +615,9 @@
       "url": "https://www.bankrate.com/banking/reviews/popular-direct/"
     },
     {
-      "name": "CFG Bank",
-      "term_months": 36,
-      "apy": 4.82,
-      "min_deposit": 500,
-      "url": null
-    },
-    {
       "name": "Sallie Mae Bank",
       "term_months": 36,
-      "apy": 4.75,
+      "apy": 4.85,
       "min_deposit": 2500,
       "url": "https://www.bankrate.com/banking/reviews/sallie-mae-bank/"
     },
@@ -680,17 +683,17 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-06T19:47:31Z",
+    "generated_at": "2026-12-08T01:09:05Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-05"
+        "detail": "Bankrate rates as of 2026-12-08"
       },
       {
         "name": "Banks parsed",
         "ok": true,
-        "detail": "11 banks"
+        "detail": "12 banks"
       },
       {
         "name": "APYs in a sane range",
@@ -710,7 +713,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-06"
+        "detail": "as of 2026-12-08"
       },
       {
         "name": "dbt tests",
@@ -721,6 +724,15 @@
     "history_weeks": 56
   },
   "brief": [
+    {
+      "date": "2026-12-08",
+      "headline": "Vio Bank is still #1 at 4.40%.",
+      "items": [
+        "Zynlo Bank joined the list at 4.10%.",
+        "Sallie Mae Bank joined the list at 4.00%.",
+        "Bask Bank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-06",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -758,11 +770,6 @@
       "items": [
         "Vio Bank's promo rate ended."
       ]
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
-      "items": []
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "data": {
         "banks": [
           {
@@ -44,18 +44,23 @@
             "promo": null
           },
           {
+            "name": "Zynlo Bank",
+            "apy": 4.1,
+            "promo": null
+          },
+          {
             "name": "Live Oak Bank",
+            "apy": 4.0,
+            "promo": null
+          },
+          {
+            "name": "Sallie Mae Bank",
             "apy": 4.0,
             "promo": null
           },
           {
             "name": "TAB Bank",
             "apy": 3.95,
-            "promo": null
-          },
-          {
-            "name": "Bask Bank",
-            "apy": 3.9,
             "promo": null
           },
           {
@@ -79,7 +84,7 @@
       }
     },
     "prev": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "data": {
         "banks": [
           {
@@ -158,6 +163,15 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-08",
+      "headline": "Vio Bank is still #1 at 4.40%.",
+      "items": [
+        "Zynlo Bank joined the list at 4.10%.",
+        "Sallie Mae Bank joined the list at 4.00%.",
+        "Bask Bank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-06",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -327,11 +341,6 @@
     {
       "date": "2026-11-07",
       "headline": "No rate changes. Peak Bank is still #1 at 4.27%.",
-      "items": []
-    },
-    {
-      "date": "2026-11-06",
-      "headline": "Peak Bank is #1 at 4.27%.",
       "items": []
     }
   ]
