@@ -138,22 +138,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     }
   ],
   "trend": {
@@ -684,7 +684,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-10T02:14:16Z",
+    "generated_at": "2026-12-11T05:10:24Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -714,7 +714,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-10"
+        "detail": "as of 2026-12-11"
       },
       {
         "name": "dbt tests",
@@ -725,6 +725,11 @@
     "history_weeks": 57
   },
   "brief": [
+    {
+      "date": "2026-12-11",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-10",
       "headline": "Vio Bank is still #1 at 4.40%.",
@@ -763,13 +768,6 @@
       "headline": "Vio Bank is still #1 at 4.40%.",
       "items": [
         "Bread Savings raised its rate 0.10 pts to 4.15%."
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "1-year Treasury moved from 4.46% to 4.52%."
       ]
     }
   ]
