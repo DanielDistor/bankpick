@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-12",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -10,9 +10,23 @@
   },
   "banks": [
     {
+      "name": "Happen Bank",
+      "apy": 4.6,
+      "promo": null,
+      "min_opening": 0,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 250,
+      "url": "https://www.happen.com/",
+      "badge": "Steady rate for 11 weeks"
+    },
+    {
       "name": "Vio Bank",
       "apy": 4.4,
-      "promo": null,
+      "promo": {
+        "apy": 4.4,
+        "months": 3,
+        "expires": null
+      },
       "min_opening": 100,
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
@@ -48,16 +62,6 @@
       "min_monthly_deposit": 0,
       "url": "https://www.everbank.com/",
       "badge": "Steady rate for 10 weeks"
-    },
-    {
-      "name": "Happen Bank",
-      "apy": 4.2,
-      "promo": null,
-      "min_opening": 0,
-      "min_balance_for_apy": 250,
-      "min_monthly_deposit": 250,
-      "url": "https://www.happen.com/",
-      "badge": "Steady rate for 11 weeks"
     },
     {
       "name": "Western State Bank",
@@ -138,22 +142,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-12"
     }
   ],
   "trend": {
@@ -588,6 +592,13 @@
       "url": "https://www.bankrate.com/banking/reviews/first-national-bank-of-america/"
     },
     {
+      "name": "Barclays",
+      "term_months": 24,
+      "apy": 5.0,
+      "min_deposit": 0,
+      "url": "https://www.bankrate.com/banking/reviews/barclays/"
+    },
+    {
       "name": "Happen Bank",
       "term_months": 24,
       "apy": 4.76,
@@ -684,12 +695,12 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-11T05:10:24Z",
+    "generated_at": "2026-12-12T05:00:02Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-10"
+        "detail": "Bankrate rates as of 2026-12-12"
       },
       {
         "name": "Banks parsed",
@@ -714,7 +725,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-11"
+        "detail": "as of 2026-12-12"
       },
       {
         "name": "dbt tests",
@@ -725,6 +736,14 @@
     "history_weeks": 57
   },
   "brief": [
+    {
+      "date": "2026-12-12",
+      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
+      "items": [
+        "Happen Bank raised its rate 0.40 pts to 4.60%.",
+        "Vio Bank added a promo: 4.40% for 3 months."
+      ]
+    },
     {
       "date": "2026-12-11",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -762,13 +781,6 @@
       "date": "2026-12-04",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Bread Savings raised its rate 0.10 pts to 4.15%."
-      ]
     }
   ]
 }
