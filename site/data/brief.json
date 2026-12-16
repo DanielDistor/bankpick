@@ -1,6 +1,81 @@
 {
   "state": {
     "last": {
+      "date": "2026-12-16",
+      "data": {
+        "banks": [
+          {
+            "name": "Happen Bank",
+            "apy": 4.6,
+            "promo": null
+          },
+          {
+            "name": "Vio Bank",
+            "apy": 4.4,
+            "promo": null
+          },
+          {
+            "name": "CIT Bank",
+            "apy": 4.35,
+            "promo": null
+          },
+          {
+            "name": "Zynlo Bank",
+            "apy": 4.3,
+            "promo": null
+          },
+          {
+            "name": "Peak Bank",
+            "apy": 4.27,
+            "promo": null
+          },
+          {
+            "name": "Accordia Bank",
+            "apy": 4.2,
+            "promo": null
+          },
+          {
+            "name": "EverBank",
+            "apy": 4.2,
+            "promo": null
+          },
+          {
+            "name": "Western State Bank",
+            "apy": 4.2,
+            "promo": null
+          },
+          {
+            "name": "Bread Savings",
+            "apy": 4.15,
+            "promo": null
+          },
+          {
+            "name": "Sallie Mae Bank",
+            "apy": 4.1,
+            "promo": null
+          },
+          {
+            "name": "Live Oak Bank",
+            "apy": 4.0,
+            "promo": null
+          },
+          {
+            "name": "TAB Bank",
+            "apy": 3.95,
+            "promo": null
+          }
+        ],
+        "fed_funds": {
+          "rate": 3.88,
+          "as_of": "2026-11-01"
+        },
+        "treasury_1y": {
+          "rate": 4.52,
+          "as_of": "2026-11-01"
+        }
+      }
+    },
+    "prev": {
       "date": "2026-12-15",
       "data": {
         "banks": [
@@ -73,92 +148,20 @@
           "as_of": "2026-11-01"
         }
       }
-    },
-    "prev": {
-      "date": "2026-12-14",
-      "data": {
-        "banks": [
-          {
-            "name": "Happen Bank",
-            "apy": 4.6,
-            "promo": null
-          },
-          {
-            "name": "Vio Bank",
-            "apy": 4.4,
-            "promo": {
-              "apy": 4.4,
-              "months": 3,
-              "expires": null
-            }
-          },
-          {
-            "name": "Zynlo Bank",
-            "apy": 4.3,
-            "promo": null
-          },
-          {
-            "name": "Peak Bank",
-            "apy": 4.27,
-            "promo": null
-          },
-          {
-            "name": "EverBank",
-            "apy": 4.2,
-            "promo": null
-          },
-          {
-            "name": "Western State Bank",
-            "apy": 4.2,
-            "promo": null
-          },
-          {
-            "name": "Bread Savings",
-            "apy": 4.15,
-            "promo": null
-          },
-          {
-            "name": "Accordia Bank",
-            "apy": 4.1,
-            "promo": null
-          },
-          {
-            "name": "Live Oak Bank",
-            "apy": 4.0,
-            "promo": null
-          },
-          {
-            "name": "Sallie Mae Bank",
-            "apy": 4.0,
-            "promo": null
-          },
-          {
-            "name": "TAB Bank",
-            "apy": 3.95,
-            "promo": null
-          },
-          {
-            "name": "CIT Bank",
-            "apy": 3.75,
-            "promo": {
-              "apy": 4.35,
-              "months": 6,
-              "expires": "2026-12-15"
-            }
-          }
-        ],
-        "fed_funds": {
-          "rate": 3.88,
-          "as_of": "2026-11-01"
-        },
-        "treasury_1y": {
-          "rate": 4.52,
-          "as_of": "2026-11-01"
-        }
-      }
     }
   },
   "log": [
+    {
+      "date": "2026-12-16",
+      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
+      "items": [
+        "CIT Bank raised its rate 0.60 pts to 4.35%.",
+        "Accordia Bank raised its rate 0.10 pts to 4.20%.",
+        "Sallie Mae Bank raised its rate 0.10 pts to 4.10%.",
+        "Happen Bank joined the list at 4.60%.",
+        "CIT Bank's promo rate ended."
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
@@ -341,11 +344,6 @@
     },
     {
       "date": "2026-11-14",
-      "headline": "No rate changes. Peak Bank is still #1 at 4.27%.",
-      "items": []
-    },
-    {
-      "date": "2026-11-13",
       "headline": "No rate changes. Peak Bank is still #1 at 4.27%.",
       "items": []
     }

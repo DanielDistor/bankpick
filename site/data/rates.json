@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -10,6 +10,16 @@
   },
   "banks": [
     {
+      "name": "Happen Bank",
+      "apy": 4.6,
+      "promo": null,
+      "min_opening": 0,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": "https://www.happen.com/",
+      "badge": "Steady rate for 11 weeks"
+    },
+    {
       "name": "Vio Bank",
       "apy": 4.4,
       "promo": null,
@@ -18,6 +28,16 @@
       "min_monthly_deposit": 0,
       "url": "https://www.viobank.com/",
       "badge": "Top 3 for 4 weeks"
+    },
+    {
+      "name": "CIT Bank",
+      "apy": 4.35,
+      "promo": null,
+      "min_opening": 100,
+      "min_balance_for_apy": 5000,
+      "min_monthly_deposit": 0,
+      "url": "https://www.cit.com/cit-bank/platinum-savings",
+      "badge": "Steady rate for 12 weeks"
     },
     {
       "name": "Zynlo Bank",
@@ -38,6 +58,16 @@
       "min_monthly_deposit": 0,
       "url": "https://www.peak.bank/peak-bank/savings",
       "badge": "Top 3 for 10 weeks"
+    },
+    {
+      "name": "Accordia Bank",
+      "apy": 4.2,
+      "promo": null,
+      "min_opening": 100,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": null,
+      "badge": "Steady rate for 9 weeks"
     },
     {
       "name": "EverBank",
@@ -70,14 +100,14 @@
       "badge": "Rate up 0.10%"
     },
     {
-      "name": "Accordia Bank",
+      "name": "Sallie Mae Bank",
       "apy": 4.1,
       "promo": null,
-      "min_opening": 100,
+      "min_opening": 0,
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Steady rate for 9 weeks"
+      "badge": "Steady rate for 8 weeks"
     },
     {
       "name": "Live Oak Bank",
@@ -90,16 +120,6 @@
       "badge": "Steady rate for 14 weeks"
     },
     {
-      "name": "Sallie Mae Bank",
-      "apy": 4.0,
-      "promo": null,
-      "min_opening": 0,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": null,
-      "badge": "Steady rate for 8 weeks"
-    },
-    {
       "name": "TAB Bank",
       "apy": 3.95,
       "promo": null,
@@ -108,42 +128,28 @@
       "min_monthly_deposit": 0,
       "url": "https://www.tabbank.com/",
       "badge": "Steady rate for 12 weeks"
-    },
-    {
-      "name": "CIT Bank",
-      "apy": 3.75,
-      "promo": {
-        "apy": 4.35,
-        "months": 6,
-        "expires": "2026-12-15"
-      },
-      "min_opening": 100,
-      "min_balance_for_apy": 5000,
-      "min_monthly_deposit": 0,
-      "url": "https://www.cit.com/cit-bank/platinum-savings",
-      "badge": "Steady rate for 12 weeks"
     }
   ],
   "big_banks": [
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     }
   ],
   "trend": {
@@ -522,24 +528,17 @@
       "url": null
     },
     {
+      "name": "Popular Direct",
+      "term_months": 6,
+      "apy": 4.6,
+      "min_deposit": 10000,
+      "url": null
+    },
+    {
       "name": "Live Oak Bank",
       "term_months": 6,
       "apy": 4.55,
       "min_deposit": 2500,
-      "url": null
-    },
-    {
-      "name": "Happen Bank",
-      "term_months": 6,
-      "apy": 4.5,
-      "min_deposit": 500,
-      "url": null
-    },
-    {
-      "name": "Popular Direct",
-      "term_months": 6,
-      "apy": 4.45,
-      "min_deposit": 10000,
       "url": null
     },
     {
@@ -554,13 +553,6 @@
       "term_months": 12,
       "apy": 4.85,
       "min_deposit": 10000,
-      "url": null
-    },
-    {
-      "name": "BTG Pactual Bank",
-      "term_months": 12,
-      "apy": 4.8,
-      "min_deposit": 500,
       "url": null
     },
     {
@@ -599,18 +591,18 @@
       "url": "https://www.bankrate.com/banking/reviews/marcus/"
     },
     {
+      "name": "Popular Direct",
+      "term_months": 36,
+      "apy": 5.0,
+      "min_deposit": 10000,
+      "url": "https://www.bankrate.com/banking/reviews/popular-direct/"
+    },
+    {
       "name": "BTG Pactual Bank",
       "term_months": 36,
       "apy": 4.85,
       "min_deposit": 500,
       "url": null
-    },
-    {
-      "name": "Popular Direct",
-      "term_months": 36,
-      "apy": 4.85,
-      "min_deposit": 10000,
-      "url": "https://www.bankrate.com/banking/reviews/popular-direct/"
     },
     {
       "name": "Sallie Mae Bank",
@@ -622,7 +614,7 @@
     {
       "name": "E*TRADE",
       "term_months": 36,
-      "apy": 4.7,
+      "apy": 4.8,
       "min_deposit": 0,
       "url": "https://www.bankrate.com/banking/reviews/morgan-stanley-private/"
     },
@@ -636,7 +628,7 @@
     {
       "name": "Popular Direct",
       "term_months": 60,
-      "apy": 5.0,
+      "apy": 5.1,
       "min_deposit": 10000,
       "url": null
     },
@@ -648,16 +640,9 @@
       "url": null
     },
     {
-      "name": "Sallie Mae Bank",
-      "term_months": 60,
-      "apy": 5.0,
-      "min_deposit": 2500,
-      "url": null
-    },
-    {
       "name": "Synchrony Bank",
       "term_months": 60,
-      "apy": 4.8,
+      "apy": 5.0,
       "min_deposit": 0,
       "url": "https://www.bankrate.com/banking/reviews/synchrony-bank/"
     }
@@ -681,17 +666,17 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-15T09:23:13Z",
+    "generated_at": "2026-12-16T05:31:05Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-15"
+        "detail": "Bankrate rates as of 2026-12-16"
       },
       {
         "name": "Banks parsed",
         "ok": true,
-        "detail": "11 banks"
+        "detail": "12 banks"
       },
       {
         "name": "APYs in a sane range",
@@ -711,7 +696,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-15"
+        "detail": "as of 2026-12-16"
       },
       {
         "name": "dbt tests",
@@ -722,6 +707,17 @@
     "history_weeks": 57
   },
   "brief": [
+    {
+      "date": "2026-12-16",
+      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
+      "items": [
+        "CIT Bank raised its rate 0.60 pts to 4.35%.",
+        "Accordia Bank raised its rate 0.10 pts to 4.20%.",
+        "Sallie Mae Bank raised its rate 0.10 pts to 4.10%.",
+        "Happen Bank joined the list at 4.60%.",
+        "CIT Bank's promo rate ended."
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
@@ -762,15 +758,6 @@
       "headline": "Vio Bank is still #1 at 4.40%.",
       "items": [
         "Vio Bank's promo rate ended."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Zynlo Bank joined the list at 4.30%.",
-        "Sallie Mae Bank joined the list at 4.00%.",
-        "Bask Bank dropped off the list."
       ]
     }
   ]
