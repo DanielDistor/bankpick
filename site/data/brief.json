@@ -12,12 +12,11 @@
           {
             "name": "Vio Bank",
             "apy": 4.4,
-            "promo": null
-          },
-          {
-            "name": "CIT Bank",
-            "apy": 4.35,
-            "promo": null
+            "promo": {
+              "apy": 4.4,
+              "months": 3,
+              "expires": null
+            }
           },
           {
             "name": "Zynlo Bank",
@@ -63,6 +62,15 @@
             "name": "TAB Bank",
             "apy": 3.95,
             "promo": null
+          },
+          {
+            "name": "CIT Bank",
+            "apy": 3.75,
+            "promo": {
+              "apy": 4.6,
+              "months": 6,
+              "expires": "2027-03-31"
+            }
           }
         ],
         "fed_funds": {
@@ -155,11 +163,10 @@
       "date": "2026-12-16",
       "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
       "items": [
-        "CIT Bank raised its rate 0.60 pts to 4.35%.",
         "Accordia Bank raised its rate 0.10 pts to 4.20%.",
         "Sallie Mae Bank raised its rate 0.10 pts to 4.10%.",
         "Happen Bank joined the list at 4.60%.",
-        "CIT Bank's promo rate ended."
+        "Vio Bank added a promo: 4.40% for 3 months."
       ]
     },
     {

@@ -583,8 +583,8 @@ The best high-yield savings accounts give you a safe place to earn more interest
 **Best online high-yield savings account rates**
 
   - Happen Bank — 4.60% APY, No minimum deposit
+  - CIT Bank — 4.60% APY, $100 minimum deposit
   - Vio Bank — 4.40% APY, $100 minimum deposit
-  - CIT Bank — 4.35% APY, $100 minimum deposit
   - Zynlo Bank — 4.30% APY, No minimum deposit
   - Peak Bank — 4.27% APY, $100 minimum deposit
   - EverBank — 4.20% APY, No minimum deposit
@@ -652,6 +652,34 @@ Min. balance for APYMinimum balance for APY
 Est. earningsEstimated earnings
 
 Bankrate score
+
+CIT Bank Platinum Savings account
+
+4.6
+
+Bankrate score: 4.6 out of 5Member FDIC
+
+APY as of 12/16/2026
+    4.60%
+
+Min. balance for APYMinimum balance for APY
+    $400
+
+Est. earningsEstimated earnings
+    $2,300
+
+Bankrate score
+    
+
+4.6/5Bankrate score: 4.6 out of 5
+
+Limited time offerOffer expires 3/31/2027Earn up to 4.60% APY. Enter promo code BOOST85 to receive a 0.85% APY bonus for six months from account opening.
+
+Next
+
+Show more details
+
+Limited time offerOffer expires 3/31/2027Earn up to 4.60% APY. Enter promo code BOOST85 to receive a 0.85% APY bonus for six months from account opening.
 
 Capital One 360 Performance Savings™
 
@@ -791,6 +819,34 @@ Show more details
 
 Get up to 3.75% interest. See requirements below**
 
+Vio Bank savings
+
+4.8
+
+Bankrate score: 4.8 out of 5Member FDIC
+
+APY as of 12/16/2026
+    4.40%
+
+Min. balance for APYMinimum balance for APY
+    $0
+
+Est. earningsEstimated earnings
+    $2,200
+
+Bankrate score
+    
+
+4.8/5Bankrate score: 4.8 out of 5
+
+Limited time offer3-Month Promotional Offer Earn 4.40% APY for 3 months with a new Online Savings account.
+
+Next
+
+Show more details
+
+Limited time offer3-Month Promotional Offer Earn 4.40% APY for 3 months with a new Online Savings account.
+
 Mercury Personal High Yield Savings Account
 
 \--/5Bankrate score: not availableFDIC Insurance Eligible via Program Banks. See Offer Details.
@@ -837,7 +893,31 @@ Next
 
 Show more details
 
-Showing 7 of 7
+Premier Online Savings
+
+\--/5Bankrate score: not availableMember FDIC
+
+APY as of 12/16/2026
+    4.25%
+
+Min. balance for APYMinimum balance for APY
+    $1,000
+
+Est. earningsEstimated earnings
+    $2,125
+
+Bankrate score
+    
+
+\--/5Bankrate score: not available
+
+Next
+
+Show more details
+
+Show more results
+
+Showing 10 of 11
 
 ## Don't settle for big-bank rates. Find a higher APY.
 
@@ -979,6 +1059,7 @@ See table view
 
 Date| Vio Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 4.40%| 0.58%  
 12/08/2026| 4.40%| 0.58%  
 12/01/2026| 4.40%| 0.58%  
 11/24/2026| 4.40%| 0.57%  
@@ -1042,16 +1123,16 @@ Bankrate score: 4.6 out of 5
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/cit-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
 APY as of 12/16/2026
-    4.35%
+    3.75%
 
 Min. balance for APYMinimum balance for APY
-    $5,000
+    $400
 
 Min. opening balanceMinimum opening balance
     $100
 
 Est. earningsEstimated earnings
-    $2,175
+    $1,875
 
 #### Why CIT Bank:
 
@@ -1102,6 +1183,7 @@ See table view
 
 Date| CIT Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 3.75%| 0.58%  
 12/08/2026| 3.75%| 0.58%  
 12/01/2026| 3.75%| 0.58%  
 11/24/2026| 3.75%| 0.57%  
@@ -1187,6 +1269,7 @@ See table view
 
 Date| Peak Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 4.27%| 0.58%  
 12/08/2026| 4.27%| 0.58%  
 12/01/2026| 4.27%| 0.58%  
 11/24/2026| 4.27%| 0.57%  
@@ -1297,6 +1380,7 @@ See table view
 
 Date| EverBank APY| National average APY  
 ---|---|---  
+12/11/2026| 4.20%| 0.58%  
 12/04/2026| 4.20%| 0.58%  
 11/30/2026| 4.20%| 0.57%  
 11/20/2026| 4.20%| 0.57%  
@@ -1524,6 +1608,7 @@ See table view
 
 Date| Western State APY| National average APY  
 ---|---|---  
+12/15/2026| 4.20%| 0.58%  
 12/08/2026| 4.20%| 0.58%  
 12/01/2026| 4.20%| 0.58%  
 11/24/2026| 4.20%| 0.57%  
@@ -1574,7 +1659,7 @@ Bankrate score: 5.0 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/zynlo-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/15/2026
+APY as of 12/16/2026
     4.30%
 
 Min. balance for APYMinimum balance for APY
@@ -1609,7 +1694,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/15/2026
+    12/16/2026
 
 Minimum deposit to open
     $0
@@ -1637,6 +1722,7 @@ See table view
 
 Date| ZYNLO Bank APY| National average APY  
 ---|---|---  
+12/16/2026| 4.30%| 0.58%  
 12/08/2026| 4.30%| 0.58%  
 12/02/2026| 4.10%| 0.58%  
 11/25/2026| 4.10%| 0.57%  
@@ -1757,6 +1843,7 @@ See table view
 
 Date| Accordia APY| National average APY  
 ---|---|---  
+12/15/2026| 4.20%| 0.58%  
 12/08/2026| 4.10%| 0.58%  
 12/01/2026| 4.10%| 0.58%  
 11/24/2026| 4.10%| 0.57%  
@@ -1882,6 +1969,7 @@ See table view
 
 Date| Bread Savings APY| National average APY  
 ---|---|---  
+12/15/2026| 4.15%| 0.58%  
 12/08/2026| 4.15%| 0.58%  
 12/01/2026| 4.05%| 0.58%  
 11/24/2026| 4.05%| 0.57%  
@@ -1942,7 +2030,7 @@ Bankrate score: 5.0 out of 5
 
 [Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/sallie-mae-bank/?wealthPostReviewModal=SAVINGS_MMA)
 
-APY as of 12/15/2026
+APY as of 12/16/2026
     4.10%
 
 Min. balance for APYMinimum balance for APY
@@ -1976,7 +2064,7 @@ Pros & consAccount detailsRate history
 
 
 Offer valid as of
-    12/15/2026
+    12/16/2026
 
 Minimum deposit to open
     $0
@@ -2004,6 +2092,7 @@ See table view
 
 Date| Sallie Mae Bank APY| National average APY  
 ---|---|---  
+12/16/2026| 4.10%| 0.58%  
 12/08/2026| 4.00%| 0.58%  
 12/02/2026| 4.00%| 0.58%  
 11/25/2026| 4.00%| 0.57%  
@@ -2130,6 +2219,7 @@ See table view
 
 Date| Live Oak APY| National average APY  
 ---|---|---  
+12/15/2026| 4.00%| 0.58%  
 12/08/2026| 4.00%| 0.58%  
 12/01/2026| 4.00%| 0.58%  
 11/24/2026| 4.00%| 0.57%  
@@ -2255,6 +2345,7 @@ See table view
 
 Date| TAB Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 3.95%| 0.58%  
 12/08/2026| 3.95%| 0.58%  
 12/01/2026| 3.95%| 0.58%  
 11/24/2026| 3.95%| 0.57%  

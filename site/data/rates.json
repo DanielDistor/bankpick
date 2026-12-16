@@ -22,22 +22,16 @@
     {
       "name": "Vio Bank",
       "apy": 4.4,
-      "promo": null,
+      "promo": {
+        "apy": 4.4,
+        "months": 3,
+        "expires": null
+      },
       "min_opening": 100,
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.viobank.com/",
-      "badge": "Top 3 for 4 weeks"
-    },
-    {
-      "name": "CIT Bank",
-      "apy": 4.35,
-      "promo": null,
-      "min_opening": 100,
-      "min_balance_for_apy": 5000,
-      "min_monthly_deposit": 0,
-      "url": "https://www.cit.com/cit-bank/platinum-savings",
-      "badge": "Steady rate for 12 weeks"
+      "badge": "Top 3 for 5 weeks"
     },
     {
       "name": "Zynlo Bank",
@@ -47,7 +41,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Rate up 0.20%"
+      "badge": null
     },
     {
       "name": "Peak Bank",
@@ -57,7 +51,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.peak.bank/peak-bank/savings",
-      "badge": "Top 3 for 10 weeks"
+      "badge": "Top 3 for 11 weeks"
     },
     {
       "name": "Accordia Bank",
@@ -67,7 +61,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Steady rate for 9 weeks"
+      "badge": "Rate up 0.10%"
     },
     {
       "name": "EverBank",
@@ -77,7 +71,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.everbank.com/",
-      "badge": "Steady rate for 10 weeks"
+      "badge": "Steady rate for 11 weeks"
     },
     {
       "name": "Western State Bank",
@@ -87,7 +81,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Steady rate for 11 weeks"
+      "badge": "Steady rate for 12 weeks"
     },
     {
       "name": "Bread Savings",
@@ -97,7 +91,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.breadfinancial.com/en/bread-savings.html",
-      "badge": "Rate up 0.10%"
+      "badge": null
     },
     {
       "name": "Sallie Mae Bank",
@@ -107,7 +101,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Steady rate for 8 weeks"
+      "badge": "Rate up 0.10%"
     },
     {
       "name": "Live Oak Bank",
@@ -117,7 +111,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.liveoak.bank/",
-      "badge": "Steady rate for 14 weeks"
+      "badge": "Steady rate for 15 weeks"
     },
     {
       "name": "TAB Bank",
@@ -127,7 +121,21 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.tabbank.com/",
-      "badge": "Steady rate for 12 weeks"
+      "badge": "Steady rate for 13 weeks"
+    },
+    {
+      "name": "CIT Bank",
+      "apy": 3.75,
+      "promo": {
+        "apy": 4.6,
+        "months": 6,
+        "expires": "2027-03-31"
+      },
+      "min_opening": 100,
+      "min_balance_for_apy": 400,
+      "min_monthly_deposit": 0,
+      "url": "https://www.cit.com/cit-bank/platinum-savings",
+      "badge": "Steady rate for 13 weeks"
     }
   ],
   "big_banks": [
@@ -438,6 +446,11 @@
         "week": "2026-12-07",
         "name": "Vio Bank",
         "apy": 4.4
+      },
+      {
+        "week": "2026-12-14",
+        "name": "Vio Bank",
+        "apy": 4.4
       }
     ],
     "fed_funds": [
@@ -577,6 +590,13 @@
       "url": "https://www.bankrate.com/banking/reviews/first-national-bank-of-america/"
     },
     {
+      "name": "Barclays",
+      "term_months": 24,
+      "apy": 5.0,
+      "min_deposit": 0,
+      "url": "https://www.bankrate.com/banking/reviews/barclays/"
+    },
+    {
       "name": "Happen Bank",
       "term_months": 24,
       "apy": 4.76,
@@ -666,7 +686,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-16T05:31:05Z",
+    "generated_at": "2026-12-16T20:43:08Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -704,18 +724,17 @@
         "detail": "51 of 51 passed"
       }
     ],
-    "history_weeks": 57
+    "history_weeks": 58
   },
   "brief": [
     {
       "date": "2026-12-16",
       "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
       "items": [
-        "CIT Bank raised its rate 0.60 pts to 4.35%.",
         "Accordia Bank raised its rate 0.10 pts to 4.20%.",
         "Sallie Mae Bank raised its rate 0.10 pts to 4.10%.",
         "Happen Bank joined the list at 4.60%.",
-        "CIT Bank's promo rate ended."
+        "Vio Bank added a promo: 4.40% for 3 months."
       ]
     },
     {

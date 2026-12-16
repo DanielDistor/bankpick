@@ -633,8 +633,8 @@ Opening a certificate of deposit (CD) allows you to lock in an attractive fixed 
   - BTG Pactual Bank — 4.30% – 4.90% APY, $500 minimum deposit — 3 months - 5 years
   - Bread Savings — 3.95% – 4.90% APY, $1,500 minimum deposit — 3 months - 5 years
   - Happen Bank — 3.40% – 4.85% APY, $500 minimum deposit — 6 months - 5 years
+  - First National Bank of America — 4.05% – 4.75% APY, $1,000 minimum deposit — 3 months - 10 years
   - Marcus by Goldman Sachs — 3.75% – 4.70% APY, $500 minimum deposit — 6 months - 6 years
-  - First National Bank of America — 4.05% – 4.65% APY, $1,000 minimum deposit — 3 months - 6 years
   - Third Federal Savings and Loan Association of Cleveland — 3.00% – 4.00% APY, $500 minimum deposit — 3 years - 5 years
 
 
@@ -756,112 +756,12 @@ Min. depositMinimum deposit
     $0
 
 Term
-    18 month
-
-Bankrate score
-    
-
-4.5/5Bankrate score: 4.5 out of 5
-
-Next
-
-Show more details
-
-Barclays CD
-
-4.5
-
-Bankrate score: 4.5 out of 5Member FDIC
-
-APY as of 12/16/2026
-    4.75%
-
-Min. depositMinimum deposit
-    $0
-
-Term
     1 year
 
 Bankrate score
     
 
 4.5/5Bankrate score: 4.5 out of 5
-
-Next
-
-Show more details
-
-Barclays CD
-
-4.5
-
-Bankrate score: 4.5 out of 5Member FDIC
-
-APY as of 12/16/2026
-    5.00%
-
-Min. depositMinimum deposit
-    $0
-
-Term
-    2 year
-
-Bankrate score
-    
-
-4.5/5Bankrate score: 4.5 out of 5
-
-Next
-
-Show more details
-
-Capital One CD
-
-4.6
-
-Bankrate score: 4.6 out of 5Member FDIC
-
-APY as of 12/16/2026
-    4.45%
-
-Min. depositMinimum deposit
-    $0
-
-Term
-    1 year
-
-Bankrate score
-    
-
-4.6/5Bankrate score: 4.6 out of 5
-
-Start saving today with no minimum balance required
-
-Next
-
-Show more details
-
-Start saving today with no minimum balance required
-
-Happen Bank CD
-
-4.6
-
-Bankrate score: 4.6 out of 5Member FDIC
-
-APY as of 12/16/2026
-    4.85%
-
-Min. depositMinimum deposit
-    $500
-
-Term
-    11 month
-
-Bankrate score
-    
-
-4.6/5Bankrate score: 4.6 out of 5
 
 Next
 
@@ -891,17 +791,15 @@ Next
 
 Show more details
 
-Third Federal 12-Month Online CD
+NexBank CD
 
-3.5
-
-Bankrate score: 3.5 out of 5Member FDIC
+\--/5Bankrate score: not availableMember FDIC
 
 APY as of 12/16/2026
-    4.65%
+    4.55%
 
 Min. depositMinimum deposit
-    $500
+    $25,000
 
 Term
     1 year
@@ -909,15 +807,35 @@ Term
 Bankrate score
     
 
-3.5/5Bankrate score: 3.5 out of 5
-
-Open an online-only CD with a great rate and $500 minimum deposit
+\--/5Bankrate score: not available
 
 Next
 
 Show more details
 
-Open an online-only CD with a great rate and $500 minimum deposit
+Certificate of Deposit
+
+4.3
+
+Bankrate score: 4.3 out of 5Member FDIC
+
+APY as of 12/16/2026
+    4.60%
+
+Min. depositMinimum deposit
+    $1,000
+
+Term
+    13 month
+
+Bankrate score
+    
+
+4.3/5Bankrate score: 4.3 out of 5
+
+Next
+
+Show more details
 
 Synchrony Bank CD
 
@@ -947,7 +865,7 @@ Show more details
 
 Open a CD Account with Great Rates and No Minimum Deposit.
 
-Showing 10 of 10
+Showing 7 of 7
 
 ## Don't settle for big-bank rates. Find a higher APY.
 
@@ -1078,6 +996,7 @@ See table view
 
 Date| Popular Direct APY| National average APY  
 ---|---|---  
+12/15/2026| 5.00%| 1.76%  
 12/08/2026| 4.85%| 1.76%  
 12/01/2026| 4.85%| 1.76%  
 11/24/2026| 4.85%| 1.74%  
@@ -1194,6 +1113,7 @@ See table view
 
 Date| Happen Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 4.76%| 1.92%  
 12/08/2026| 4.76%| 1.92%  
 12/01/2026| 4.76%| 1.92%  
 11/24/2026| 4.76%| 1.90%  
@@ -1405,6 +1325,7 @@ See table view
 
 Date| Sallie Mae Bank APY| National average APY  
 ---|---|---  
+12/16/2026| 4.85%| 1.76%  
 12/08/2026| 4.85%| 1.76%  
 12/02/2026| 4.75%| 1.76%  
 11/25/2026| 4.75%| 1.74%  
@@ -1521,6 +1442,7 @@ See table view
 
 Date| BTG Pactual Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 4.85%| 1.98%  
 12/08/2026| 4.85%| 1.98%  
 12/01/2026| 4.85%| 1.98%  
 11/24/2026| 4.85%| 1.97%  
@@ -1637,6 +1559,7 @@ See table view
 
 Date| Synchrony Bank APY| National average APY  
 ---|---|---  
+12/15/2026| 5.00%| 1.81%  
 12/08/2026| 4.80%| 1.81%  
 12/01/2026| 4.80%| 1.81%  
 11/24/2026| 4.80%| 1.78%  
@@ -1753,6 +1676,7 @@ See table view
 
 Date| E*TRADE from Morgan Stanley APY| National average APY  
 ---|---|---  
+12/15/2026| 4.80%| 1.76%  
 12/08/2026| 4.70%| 1.76%  
 12/01/2026| 4.70%| 1.76%  
 11/24/2026| 4.70%| 1.74%  
@@ -1868,6 +1792,7 @@ See table view
 
 Date| Quorum Federal Credit Union APY| National average APY  
 ---|---|---  
+12/15/2026| 4.65%| 2.15%  
 12/08/2026| 4.65%| 2.15%  
 12/01/2026| 4.50%| 2.15%  
 11/24/2026| 4.50%| 2.13%  
@@ -1984,6 +1909,7 @@ See table view
 
 Date| Bread Savings APY| National average APY  
 ---|---|---  
+12/15/2026| 4.90%| 2.45%  
 12/08/2026| 4.90%| 2.45%  
 12/01/2026| 4.85%| 2.45%  
 11/24/2026| 4.85%| 2.43%  
@@ -2102,6 +2028,7 @@ See table view
 
 Date| Marcus by Goldman Sachs APY| National average APY  
 ---|---|---  
+12/16/2026| 4.70%| 1.92%  
 12/08/2026| 4.70%| 1.92%  
 12/01/2026| 4.60%| 1.92%  
 11/24/2026| 4.60%| 1.90%  
@@ -2153,6 +2080,123 @@ Date| Marcus by Goldman Sachs APY| National average APY
 01/06/2026| 3.95%| 1.70%  
 12/29/2025| 3.95%| N/A  
 12/23/2025| 3.95%| N/A  
+  
+### Barclays CD
+
+[](https://www.bankrate.com/banking/reviews/barclays/?wealthPostReviewModal=CD)
+
+Member FDIC4.5
+
+Bankrate score: 4.5 out of 5
+
+[Read review, opens in a new tab](https://www.bankrate.com/banking/reviews/barclays/?wealthPostReviewModal=CD)
+
+APY as of 12/16/2026
+    5.00%
+
+Min. opening balanceMinimum opening balance
+    $0
+
+Term
+    2 year
+
+#### Why Barclays:
+
+Barclays offers solid to competitive yields on its CDs and doesn’t require a minimum opening deposit. It also allows a long grace period for deciding what to do with your funds once a CD matures — a full 14 days.
+
+Show details
+
+Pros & consAccount detailsRate history
+
+#### Pros
+
+  - No minimum deposit for any of the CDs.
+  - Competitive yields across CDs.
+  - Long grace period of 14 days.
+
+
+
+#### Cons
+
+  - No specialty CDs available.
+
+
+
+Offer valid as of
+    12/16/2026
+
+Minimum deposit
+    $0
+
+Early withdrawal penalty for 2 year CD
+    90 days
+
+#### Rate history for Barclays CD accounts
+
+See how rates for this account have changed over time. Interact with the trend lines to view APY by date.
+
+How do we get this data?
+
+Barclays APY
+
+National average APY
+
+See table view
+
+Date| Barclays APY| National average APY  
+---|---|---  
+12/15/2026| 5.00%| 1.92%  
+12/08/2026| 4.75%| 1.92%  
+12/01/2026| 4.75%| 1.92%  
+11/24/2026| 4.75%| 1.90%  
+11/17/2026| 4.75%| 1.90%  
+11/10/2026| 4.75%| 1.90%  
+11/03/2026| 4.75%| 1.90%  
+10/27/2026| 4.75%| 1.91%  
+10/20/2026| 4.75%| 1.91%  
+10/13/2026| 4.75%| 1.91%  
+10/06/2026| 4.35%| 1.91%  
+09/29/2026| 4.35%| 1.82%  
+09/22/2026| 4.35%| 1.82%  
+09/15/2026| 4.35%| 1.82%  
+09/08/2026| 3.00%| 1.82%  
+09/01/2026| 3.00%| 1.82%  
+08/25/2026| 3.00%| 1.81%  
+08/18/2026| 3.00%| 1.81%  
+08/11/2026| 3.00%| 1.81%  
+08/04/2026| 3.00%| 1.81%  
+07/28/2026| 3.00%| 1.79%  
+07/21/2026| 3.00%| 1.79%  
+07/14/2026| 3.00%| 1.79%  
+07/07/2026| 3.00%| 1.79%  
+06/30/2026| 3.00%| 1.77%  
+06/23/2026| 3.00%| 1.77%  
+06/16/2026| 3.00%| 1.77%  
+06/09/2026| 3.00%| 1.77%  
+06/02/2026| 3.00%| 1.77%  
+05/26/2026| 3.00%| 1.76%  
+05/19/2026| 3.00%| 1.76%  
+05/12/2026| 3.00%| 1.76%  
+05/05/2026| 3.00%| 1.76%  
+04/28/2026| 3.00%| 1.74%  
+04/21/2026| 3.00%| 1.74%  
+04/14/2026| 3.00%| 1.74%  
+04/07/2026| 3.00%| 1.74%  
+03/31/2026| 3.00%| 1.73%  
+03/24/2026| 3.00%| 1.73%  
+03/17/2026| 3.00%| 1.73%  
+03/10/2026| 3.00%| 1.73%  
+03/03/2026| 3.00%| 1.73%  
+02/24/2026| 3.00%| 1.72%  
+02/17/2026| 2.50%| 1.72%  
+02/10/2026| 2.50%| 1.72%  
+02/03/2026| 2.50%| 1.72%  
+01/27/2026| 2.50%| 1.70%  
+01/20/2026| 2.50%| 1.70%  
+01/13/2026| 2.50%| 1.70%  
+01/06/2026| 2.50%| 1.70%  
+12/30/2025| 2.50%| N/A  
+12/23/2025| 2.50%| N/A  
   
 ##  How Bankrate works
 
@@ -2280,11 +2324,11 @@ Researching [average interest rates](https://www.bankrate.com/banking/cds/curren
 
 CD term |  CD national average APY  
 ---|---  
-1 year |  2.14%  
+1 year |  2.15%  
 2 year |  1.92%  
 3 year |  1.76%  
 4 year |  1.98%  
-5 year |  1.8%  
+5 year |  1.81%  
   
   - ###  How Bankrate calculates the national average
 
