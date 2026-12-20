@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -9,16 +9,6 @@
     "as_of": "2026-11-01"
   },
   "banks": [
-    {
-      "name": "Happen Bank",
-      "apy": 4.6,
-      "promo": null,
-      "min_opening": 0,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": "https://www.happen.com/",
-      "badge": "Steady rate for 11 weeks"
-    },
     {
       "name": "Vio Bank",
       "apy": 4.4,
@@ -138,22 +128,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     }
   ],
   "trend": {
@@ -593,13 +583,6 @@
       "url": "https://www.bankrate.com/banking/reviews/bread-savings/"
     },
     {
-      "name": "Barclays",
-      "term_months": 24,
-      "apy": 5.0,
-      "min_deposit": 0,
-      "url": "https://www.bankrate.com/banking/reviews/barclays/"
-    },
-    {
       "name": "Happen Bank",
       "term_months": 24,
       "apy": 4.76,
@@ -689,17 +672,17 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-19T16:27:03Z",
+    "generated_at": "2026-12-20T16:43:44Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-19"
+        "detail": "Bankrate rates as of 2026-12-20"
       },
       {
         "name": "Banks parsed",
         "ok": true,
-        "detail": "12 banks"
+        "detail": "11 banks"
       },
       {
         "name": "APYs in a sane range",
@@ -719,7 +702,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-19"
+        "detail": "as of 2026-12-20"
       },
       {
         "name": "dbt tests",
@@ -730,6 +713,13 @@
     "history_weeks": 58
   },
   "brief": [
+    {
+      "date": "2026-12-20",
+      "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
+      "items": [
+        "Happen Bank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
@@ -775,13 +765,6 @@
       "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
       "items": [
         "Happen Bank joined the list at 4.60%."
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
-      "items": [
-        "Happen Bank dropped off the list."
       ]
     }
   ]
