@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -9,16 +9,6 @@
     "as_of": "2026-11-01"
   },
   "banks": [
-    {
-      "name": "Happen Bank",
-      "apy": 4.6,
-      "promo": null,
-      "min_opening": 0,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": "https://www.happen.com/",
-      "badge": "Steady rate for 11 weeks"
-    },
     {
       "name": "Vio Bank",
       "apy": 4.4,
@@ -142,22 +132,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24"
     }
   ],
   "trend": {
@@ -691,17 +681,17 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-23T18:35:51Z",
+    "generated_at": "2026-12-24T18:14:07Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-23"
+        "detail": "Bankrate rates as of 2026-12-24"
       },
       {
         "name": "Banks parsed",
         "ok": true,
-        "detail": "12 banks"
+        "detail": "11 banks"
       },
       {
         "name": "APYs in a sane range",
@@ -721,7 +711,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-23"
+        "detail": "as of 2026-12-24"
       },
       {
         "name": "dbt tests",
@@ -732,6 +722,13 @@
     "history_weeks": 59
   },
   "brief": [
+    {
+      "date": "2026-12-24",
+      "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
+      "items": [
+        "Happen Bank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-23",
       "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
@@ -774,13 +771,6 @@
       "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
       "items": [
         "Happen Bank dropped off the list."
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "Happen Bank is still #1 at 4.60%.",
-      "items": [
-        "Vio Bank's promo rate ended."
       ]
     }
   ]
