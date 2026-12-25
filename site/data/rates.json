@@ -132,22 +132,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     }
   ],
   "trend": {
@@ -681,7 +681,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-24T18:14:07Z",
+    "generated_at": "2026-12-25T18:15:08Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -711,7 +711,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-24"
+        "detail": "as of 2026-12-25"
       },
       {
         "name": "dbt tests",
@@ -722,6 +722,11 @@
     "history_weeks": 59
   },
   "brief": [
+    {
+      "date": "2026-12-25",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-24",
       "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
@@ -764,13 +769,6 @@
       "items": [
         "Bread Savings raised its rate 0.10 pts to 4.25%.",
         "Happen Bank joined the list at 4.60%."
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
-      "items": [
-        "Happen Bank dropped off the list."
       ]
     }
   ]

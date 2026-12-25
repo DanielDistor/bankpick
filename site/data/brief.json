@@ -1,7 +1,7 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "data": {
         "banks": [
           {
@@ -79,14 +79,9 @@
       }
     },
     "prev": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "data": {
         "banks": [
-          {
-            "name": "Happen Bank",
-            "apy": 4.6,
-            "promo": null
-          },
           {
             "name": "Vio Bank",
             "apy": 4.4,
@@ -163,6 +158,11 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-25",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-24",
       "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
@@ -360,13 +360,6 @@
       "date": "2026-11-23",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Vio Bank's promo rate ended."
-      ]
     }
   ]
 }
