@@ -1,9 +1,14 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "data": {
         "banks": [
+          {
+            "name": "Happen Bank",
+            "apy": 4.6,
+            "promo": null
+          },
           {
             "name": "Vio Bank",
             "apy": 4.4,
@@ -30,11 +35,6 @@
           },
           {
             "name": "Accordia Bank",
-            "apy": 4.2,
-            "promo": null
-          },
-          {
-            "name": "EverBank",
             "apy": 4.2,
             "promo": null
           },
@@ -79,7 +79,7 @@
       }
     },
     "prev": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "data": {
         "banks": [
           {
@@ -158,6 +158,14 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-26",
+      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
+      "items": [
+        "Happen Bank joined the list at 4.60%.",
+        "EverBank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-25",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -353,11 +361,6 @@
     },
     {
       "date": "2026-11-24",
-      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
-      "items": []
-    },
-    {
-      "date": "2026-11-23",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
     }
