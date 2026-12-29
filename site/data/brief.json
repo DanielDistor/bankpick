@@ -1,7 +1,7 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "data": {
         "banks": [
           {
@@ -30,6 +30,11 @@
           },
           {
             "name": "Accordia Bank",
+            "apy": 4.2,
+            "promo": null
+          },
+          {
+            "name": "EverBank",
             "apy": 4.2,
             "promo": null
           },
@@ -74,7 +79,7 @@
       }
     },
     "prev": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "data": {
         "banks": [
           {
@@ -148,6 +153,13 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-29",
+      "headline": "Vio Bank is still #1 at 4.40%.",
+      "items": [
+        "EverBank joined the list at 4.20%."
+      ]
+    },
     {
       "date": "2026-12-28",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -346,13 +358,6 @@
       "date": "2026-11-27",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Vio Bank's promo rate ended."
-      ]
     }
   ]
 }
