@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -21,7 +21,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.viobank.com/",
-      "badge": "Top 3 for 6 weeks"
+      "badge": "Top 3 for 7 weeks"
     },
     {
       "name": "Zynlo Bank",
@@ -41,7 +41,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.peak.bank/peak-bank/savings",
-      "badge": "Top 3 for 12 weeks"
+      "badge": "Top 3 for 13 weeks"
     },
     {
       "name": "Bread Savings",
@@ -51,7 +51,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.breadfinancial.com/en/bread-savings.html",
-      "badge": "Rate up 0.10%"
+      "badge": null
     },
     {
       "name": "Accordia Bank",
@@ -71,7 +71,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.everbank.com/",
-      "badge": "Steady rate for 12 weeks"
+      "badge": "Steady rate for 13 weeks"
     },
     {
       "name": "Western State Bank",
@@ -81,7 +81,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": null,
-      "badge": "Steady rate for 13 weeks"
+      "badge": "Steady rate for 14 weeks"
     },
     {
       "name": "Sallie Mae Bank",
@@ -101,7 +101,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.liveoak.bank/",
-      "badge": "Steady rate for 16 weeks"
+      "badge": "Steady rate for 17 weeks"
     },
     {
       "name": "TAB Bank",
@@ -111,7 +111,7 @@
       "min_balance_for_apy": 0,
       "min_monthly_deposit": 0,
       "url": "https://www.tabbank.com/",
-      "badge": "Steady rate for 14 weeks"
+      "badge": "Steady rate for 15 weeks"
     },
     {
       "name": "CIT Bank",
@@ -125,29 +125,29 @@
       "min_balance_for_apy": 400,
       "min_monthly_deposit": 0,
       "url": "https://www.cit.com/cit-bank/platinum-savings",
-      "badge": "Steady rate for 14 weeks"
+      "badge": "Steady rate for 15 weeks"
     }
   ],
   "big_banks": [
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     }
   ],
   "trend": {
@@ -446,6 +446,11 @@
         "week": "2026-12-21",
         "name": "Vio Bank",
         "apy": 4.4
+      },
+      {
+        "week": "2026-12-28",
+        "name": "Vio Bank",
+        "apy": 4.4
       }
     ],
     "fed_funds": [
@@ -681,12 +686,12 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-29T19:33:33Z",
+    "generated_at": "2026-12-30T18:58:49Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-29"
+        "detail": "Bankrate rates as of 2026-12-30"
       },
       {
         "name": "Banks parsed",
@@ -711,7 +716,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-29"
+        "detail": "as of 2026-12-30"
       },
       {
         "name": "dbt tests",
@@ -719,9 +724,14 @@
         "detail": "51 of 51 passed"
       }
     ],
-    "history_weeks": 59
+    "history_weeks": 60
   },
   "brief": [
+    {
+      "date": "2026-12-30",
+      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
+      "items": []
+    },
     {
       "date": "2026-12-29",
       "headline": "Vio Bank is still #1 at 4.40%.",
@@ -759,13 +769,6 @@
       "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
       "items": [
         "Happen Bank dropped off the list."
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
-      "items": [
-        "Happen Bank joined the list at 4.60%."
       ]
     }
   ]
