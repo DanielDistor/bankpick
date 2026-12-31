@@ -1,9 +1,14 @@
 {
   "state": {
     "last": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "data": {
         "banks": [
+          {
+            "name": "Happen Bank",
+            "apy": 4.6,
+            "promo": null
+          },
           {
             "name": "Vio Bank",
             "apy": 4.4,
@@ -12,11 +17,6 @@
               "months": 3,
               "expires": null
             }
-          },
-          {
-            "name": "Zynlo Bank",
-            "apy": 4.3,
-            "promo": null
           },
           {
             "name": "Peak Bank",
@@ -79,7 +79,7 @@
       }
     },
     "prev": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "data": {
         "banks": [
           {
@@ -158,6 +158,14 @@
     }
   },
   "log": [
+    {
+      "date": "2026-12-31",
+      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
+      "items": [
+        "Happen Bank joined the list at 4.60%.",
+        "Zynlo Bank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-30",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -356,13 +364,6 @@
       "date": "2026-11-29",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Vio Bank is still #1 at 4.40%.",
-      "items": [
-        "Vio Bank added a promo: 4.40% for 3 months."
-      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "fed_funds": {
     "rate": 3.88,
     "as_of": "2026-11-01"
@@ -9,6 +9,16 @@
     "as_of": "2026-11-01"
   },
   "banks": [
+    {
+      "name": "Happen Bank",
+      "apy": 4.6,
+      "promo": null,
+      "min_opening": 0,
+      "min_balance_for_apy": 0,
+      "min_monthly_deposit": 0,
+      "url": "https://www.happen.com/",
+      "badge": "Steady rate for 11 weeks"
+    },
     {
       "name": "Vio Bank",
       "apy": 4.4,
@@ -22,16 +32,6 @@
       "min_monthly_deposit": 0,
       "url": "https://www.viobank.com/",
       "badge": "Top 3 for 7 weeks"
-    },
-    {
-      "name": "Zynlo Bank",
-      "apy": 4.3,
-      "promo": null,
-      "min_opening": 0,
-      "min_balance_for_apy": 0,
-      "min_monthly_deposit": 0,
-      "url": null,
-      "badge": null
     },
     {
       "name": "Peak Bank",
@@ -132,22 +132,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     }
   ],
   "trend": {
@@ -686,12 +686,12 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-30T18:58:49Z",
+    "generated_at": "2026-12-31T19:26:45Z",
     "checks": [
       {
         "name": "Rates are fresh",
         "ok": true,
-        "detail": "Bankrate rates as of 2026-12-30"
+        "detail": "Bankrate rates as of 2026-12-31"
       },
       {
         "name": "Banks parsed",
@@ -716,7 +716,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-30"
+        "detail": "as of 2026-12-31"
       },
       {
         "name": "dbt tests",
@@ -727,6 +727,14 @@
     "history_weeks": 60
   },
   "brief": [
+    {
+      "date": "2026-12-31",
+      "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
+      "items": [
+        "Happen Bank joined the list at 4.60%.",
+        "Zynlo Bank dropped off the list."
+      ]
+    },
     {
       "date": "2026-12-30",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
@@ -763,13 +771,6 @@
       "date": "2026-12-25",
       "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
       "items": []
-    },
-    {
-      "date": "2026-12-24",
-      "headline": "Vio Bank takes #1 at 4.40%, passing Happen Bank.",
-      "items": [
-        "Happen Bank dropped off the list."
-      ]
     }
   ]
 }
