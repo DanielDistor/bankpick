@@ -132,22 +132,22 @@
     {
       "name": "JPMorgan Chase",
       "apy": 0.01,
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "name": "Bank of America",
       "apy": 0.04,
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "name": "Citibank",
       "apy": 0.05,
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "name": "Wells Fargo",
       "apy": 0.01,
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     }
   ],
   "trend": {
@@ -686,7 +686,7 @@
     }
   },
   "health": {
-    "generated_at": "2026-12-31T19:26:45Z",
+    "generated_at": "2027-01-01T19:23:36Z",
     "checks": [
       {
         "name": "Rates are fresh",
@@ -716,7 +716,7 @@
       {
         "name": "Big-bank rates are fresh",
         "ok": true,
-        "detail": "as of 2026-12-31"
+        "detail": "as of 2027-01-01"
       },
       {
         "name": "dbt tests",
@@ -727,6 +727,11 @@
     "history_weeks": 60
   },
   "brief": [
+    {
+      "date": "2027-01-01",
+      "headline": "No rate changes. Happen Bank is still #1 at 4.60%.",
+      "items": []
+    },
     {
       "date": "2026-12-31",
       "headline": "Happen Bank takes #1 at 4.60%, passing Vio Bank.",
@@ -766,11 +771,6 @@
         "Happen Bank joined the list at 4.60%.",
         "EverBank dropped off the list."
       ]
-    },
-    {
-      "date": "2026-12-25",
-      "headline": "No rate changes. Vio Bank is still #1 at 4.40%.",
-      "items": []
     }
   ]
 }
